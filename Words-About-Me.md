@@ -19,7 +19,7 @@ sweet
 kind-hearted
 programmer
 smart
-yoloswag
+#yoloswag
 excellent
 knowledgeable
 bright
@@ -41,3 +41,4 @@ embarrassed
 nervous
 focused
 unicorn
+
